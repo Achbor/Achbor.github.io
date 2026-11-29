@@ -103,7 +103,7 @@ const PROJECTS = [
       "Settings for push notifications, order updates, language, cache and password",
       "Guest browsing, with sign-in required for cart, favourites and profile"
     ],
-    tech: ["Flutter", "Dart", "Supabase", "AzamPay", "English/Swahili"],
+    tech: ["Flutter", "Dart", "Supabase", "English/Swahili"],
     images: ["images/agri-market/1.jpg", "images/agri-market/2.jpg", "images/agri-market/3.jpg", "images/agri-market/4.jpg"],
     links: { playstore: "", appstore: "", apk: "", demo: "", github: "", video: "" }
   },
@@ -125,7 +125,7 @@ const PROJECTS = [
       "Security first: admin-only sign-in, two-step verification, auto sign-out and an audit log of every change",
       "One-tap switch between English and Swahili"
     ],
-    tech: ["Flutter Web", "Supabase", "PostgreSQL", "Row-level security", "Cloudflare Pages"],
+    tech: ["Flutter Web", "Supabase", "Cloudflare Pages"],
     images: ["images/agri-admin/1.jpg", "images/agri-admin/2.jpg", "images/agri-admin/3.jpg"],
     links: { playstore: "", appstore: "", apk: "", demo: "", github: "", video: "" }
   },
@@ -149,13 +149,13 @@ const PROJECTS = [
       "Order management: view orders and update their status from placement to delivery",
       "Search across the panel, notifications and admin profile settings"
     ],
-    tech: ["Flutter", "Charts", "REST / database backend"],
+    tech: ["Flutter", "Charts", "database backend"],
     images: ["images/ecommerce-admin/1.jpg"],
     links: { playstore: "", appstore: "", apk: "", demo: "", github: "", video: "" }
   },
   {
     id: "church-records",
-    name: "Church Records Management System",
+    name: "Records And Data Management System",
     category: "Records system",
     platform: "Desktop",
     year: "",
